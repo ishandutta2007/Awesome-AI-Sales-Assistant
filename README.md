@@ -57,6 +57,7 @@ Commercial AI sales solutions deliver enterprise-grade call recording compliance
 | **[Regie.ai](https://www.regie.ai/)** ✉️ | **$49/month** (Pro plan) | **Free Forever Plan** (250 AI credits/month included) | **$65.6M Funding** (Venture-Backed) | Generative AI sales outreach, personalized prospecting copy, autonomous sales agents. |
 | **[Scratchpad](https://scratchpad.com/)** 📝 | **$19/user/month** (Solo plan) | **Free Forever Plan** (Includes 100 free workspace credits/mo) | **$49.6M Funding** (~$10M ARR) | AI sales workspace for fast CRM updates, pipeline notes, and deal management. |
 | **[Avoma](https://www.avoma.com/)** 🧠 | **$19/user/month** (Starter plan) | **14-Day Free Trial** (Includes 300 recording mins/mo free tier) | **$15M Funding** (Venture-Backed) | AI meeting assistant, automatic call note-taking, CRM sync, conversation analytics. |
+| **[Lead Scorer MCP](https://lead-scorer.com/mcp-server)** | [Pro €99/month](https://lead-scorer.com/#pricing) | Free CRM and MCP access with an account. Some enrichment tools consume credits. | Not disclosed | B2B market monitoring, approved LinkedIn scheduling, prospect scoring, and opportunity tracking through an OAuth-connected AI assistant. |
 
 ---
 
